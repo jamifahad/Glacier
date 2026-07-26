@@ -30,7 +30,7 @@ def get_dataset_path():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     # Construct the path to the CSV file
     csv_path = os.path.join(current_dir, "data", "customer_reviews.csv")
-    # st.write(f"Constructed CSV path: {csv_path}")
+    st.write(f"Constructed CSV path: {csv_path}")
     return csv_path
 
 
